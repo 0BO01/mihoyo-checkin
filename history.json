@@ -31,5 +31,38 @@
   "day": 5,
   "award": "菲林×20",
   "signed_now": true
+ },
+ {
+  "date": "2026-12-10",
+  "account": "账号1·349****14",
+  "game": "原神",
+  "nick": "￴",
+  "uid": "251****92",
+  "ok": true,
+  "day": 5,
+  "award": "甜甜花酿鸡×3",
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-10",
+  "account": "账号1·349****14",
+  "game": "崩坏：星穹铁道",
+  "nick": "o***",
+  "uid": "162****23",
+  "ok": true,
+  "day": 5,
+  "award": "星琼×20",
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-10",
+  "account": "账号1·349****14",
+  "game": "绝区零",
+  "nick": "￴",
+  "uid": "315****69",
+  "ok": true,
+  "day": 5,
+  "award": "菲林×20",
+  "signed_now": false
  }
 ]
