@@ -74,7 +74,7 @@
   "ok": true,
   "day": 6,
   "award": "冒险家的经验×2",
-  "signed_now": true
+  "signed_now": false
  },
  {
   "date": "2026-12-11",
@@ -85,7 +85,7 @@
   "ok": true,
   "day": 6,
   "award": "冒险记录×2",
-  "signed_now": true
+  "signed_now": false
  },
  {
   "date": "2026-12-11",
@@ -96,6 +96,33 @@
   "ok": true,
   "day": 6,
   "award": "正式调查员记录×2",
-  "signed_now": true
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-11",
+  "account": "账号2·342****89",
+  "game": "原神",
+  "nick": "r***",
+  "uid": "245****14",
+  "ok": false,
+  "error": "-100 请登录后重试（-100）"
+ },
+ {
+  "date": "2026-12-11",
+  "account": "账号2·342****89",
+  "game": "崩坏：星穹铁道",
+  "nick": "别***",
+  "uid": "126****55",
+  "ok": false,
+  "error": "-100 请登录后重试（-100）"
+ },
+ {
+  "date": "2026-12-11",
+  "account": "账号2·342****89",
+  "game": "绝区零",
+  "nick": "玩***",
+  "uid": "287****30",
+  "ok": false,
+  "error": "-100 尚未登录页面，请检查网络环境后重新进入页面(-100)"
  }
 ]
