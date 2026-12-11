@@ -118,7 +118,7 @@
   "ok": true,
   "day": 1,
   "award": "冒险记录×2",
-  "signed_now": true
+  "signed_now": false
  },
  {
   "date": "2026-12-11",
@@ -129,6 +129,6 @@
   "ok": true,
   "day": 1,
   "award": "正式调查员记录×2",
-  "signed_now": true
+  "signed_now": false
  }
 ]
