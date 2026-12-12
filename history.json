@@ -130,5 +130,71 @@
   "day": 1,
   "award": "正式调查员记录×2",
   "signed_now": false
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号1·349****14",
+  "game": "原神",
+  "nick": "￴",
+  "uid": "251****92",
+  "ok": true,
+  "day": 7,
+  "award": "摩拉×8000",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号1·349****14",
+  "game": "崩坏：星穹铁道",
+  "nick": "o***",
+  "uid": "162****23",
+  "ok": true,
+  "day": 7,
+  "award": "凝缩以太×1",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号1·349****14",
+  "game": "绝区零",
+  "nick": "￴",
+  "uid": "315****69",
+  "ok": true,
+  "day": 7,
+  "award": "变频音擎电源×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号2·342****89",
+  "game": "原神",
+  "nick": "r***",
+  "uid": "245****14",
+  "ok": true,
+  "day": 2,
+  "award": "精锻用良矿×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号2·342****89",
+  "game": "崩坏：星穹铁道",
+  "nick": "别***",
+  "uid": "126****55",
+  "ok": true,
+  "day": 2,
+  "award": "凝缩以太×1",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-12",
+  "account": "账号2·342****89",
+  "game": "绝区零",
+  "nick": "玩***",
+  "uid": "287****30",
+  "ok": true,
+  "day": 2,
+  "award": "变频音擎电源×3",
+  "signed_now": true
  }
 ]
