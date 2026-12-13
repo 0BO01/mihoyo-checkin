@@ -196,5 +196,71 @@
   "day": 2,
   "award": "变频音擎电源×3",
   "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号1·349****14",
+  "game": "原神",
+  "nick": "￴",
+  "uid": "251****92",
+  "ok": true,
+  "day": 8,
+  "award": "冒险家的经验×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号1·349****14",
+  "game": "崩坏：星穹铁道",
+  "nick": "o***",
+  "uid": "162****23",
+  "ok": true,
+  "day": 8,
+  "award": "遗失碎金×1",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号1·349****14",
+  "game": "绝区零",
+  "nick": "￴",
+  "uid": "315****69",
+  "ok": true,
+  "day": 8,
+  "award": "邦布算法模块×1",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号2·342****89",
+  "game": "原神",
+  "nick": "r***",
+  "uid": "245****14",
+  "ok": true,
+  "day": 3,
+  "award": "摩拉×5000",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号2·342****89",
+  "game": "崩坏：星穹铁道",
+  "nick": "别***",
+  "uid": "126****55",
+  "ok": true,
+  "day": 3,
+  "award": "信用点×5000",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-13",
+  "account": "账号2·342****89",
+  "game": "绝区零",
+  "nick": "玩***",
+  "uid": "287****30",
+  "ok": true,
+  "day": 3,
+  "award": "丁尼×3000",
+  "signed_now": true
  }
 ]
