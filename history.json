@@ -1318,5 +1318,71 @@
   "day": 20,
   "award": "菲林×20",
   "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号1·349****14",
+  "game": "原神",
+  "nick": "￴",
+  "uid": "251****92",
+  "ok": true,
+  "day": 26,
+  "award": "杏仁豆腐×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号1·349****14",
+  "game": "崩坏：星穹铁道",
+  "nick": "o***",
+  "uid": "162****23",
+  "ok": true,
+  "day": 26,
+  "award": "提纯以太×2",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号1·349****14",
+  "game": "绝区零",
+  "nick": "￴",
+  "uid": "315****69",
+  "ok": true,
+  "day": 26,
+  "award": "音擎能源模块×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号2·342****89",
+  "game": "原神",
+  "nick": "r***",
+  "uid": "245****14",
+  "ok": true,
+  "day": 21,
+  "award": "摩拉×8000",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号2·342****89",
+  "game": "崩坏：星穹铁道",
+  "nick": "别***",
+  "uid": "126****55",
+  "ok": true,
+  "day": 21,
+  "award": "冒险记录×3",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-31",
+  "account": "账号2·342****89",
+  "game": "绝区零",
+  "nick": "玩***",
+  "uid": "287****30",
+  "ok": true,
+  "day": 21,
+  "award": "晶质镀剂×2",
+  "signed_now": true
  }
 ]
